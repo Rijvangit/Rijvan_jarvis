@@ -2,3 +2,5 @@ pyttsx3
 wikipedia
 pywhatkit
 pyjokes
+SpeechRecognition
+PyAudio
